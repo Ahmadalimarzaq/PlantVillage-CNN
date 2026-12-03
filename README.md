@@ -36,14 +36,16 @@ Model menggunakan empat convolution block dengan konfigurasi:
 Jumlah parameter: 26.098.534.
 
 ## Konfigurasi Training
-| Parameter        | Nilai            |
-| Framework        | PyTorch          |
-| Optimizer        | Adam             |
-| Loss Function    | CrossEntropyLoss |
-| Learning Rate    | 0.001            |
-| Epoch            | 10               |
-| Batch Size       | 32               |
-| GPU              | NVIDIA Tesla T4  |
+
+| Parameter | Nilai |
+|---|---|
+| Framework | PyTorch |
+| Optimizer | Adam |
+| Loss Function | CrossEntropyLoss |
+| Learning Rate | 0.001 |
+| Epoch | 10 |
+| Batch Size | 32 |
+| GPU | NVIDIA Tesla T4 |
 
 ## Hasil Evaluasi
 
@@ -55,11 +57,19 @@ Model CNN yang telah dilatih tersedia untuk diunduh melalui Google Drive.
 - **Download model: [Klik di sini untuk mengunduh model](https://drive.google.com/drive/folders/14-POt-RodjNMhV81ZYfjQuxFWW3OCAe6?usp=sharing)
 
 Pastikan file model diunduh sebelum menjalankan proses inferensi.
-| Metrik          | Hasil  |
-| Test Accuracy   | 96,48% |
-| Macro Precision | 95,45% |
-| Macro Recall    | 94,77% |
-| Macro F1-Score  | 95,06% |
+| Metrik | Hasil |
+|---|---:|
+| Test Accuracy | 96.48% |
+| Macro Precision | 95.45% |
+| Macro Recall | 94.77% |
+| Macro F1-Score | 95.06% |
+
+Model CNN yang telah dilatih tersedia untuk diunduh melalui Google Drive.
+
+- **Nama file:** `best_model.pth`
+- **Arsitektur:** Custom CNN
+- **Jumlah kelas:** 38
+- **Download model:** [Klik di sini untuk mengunduh model](MASUKKAN_LINK_GOOGLE_DRIVE_KAMU)
 
 ### Grafik Training
 
@@ -70,8 +80,9 @@ Pastikan file model diunduh sebelum menjalankan proses inferensi.
 ![Confusion Matrix](results/confusion_matrix.png)
 
 ## Struktur Repository
+## Struktur Repository
 
-text
+```text
 PlantVillage-CNN/
 ├── PlantVillage_CNN_Classification.ipynb
 ├── results/
@@ -80,6 +91,7 @@ PlantVillage-CNN/
 │   ├── training_graph.png
 │   └── training_history.csv
 └── README.md
+```
 
 
 ## Teknologi
