@@ -47,6 +47,14 @@ Jumlah parameter: 26.098.534.
 
 ## Hasil Evaluasi
 
+Model CNN yang telah dilatih tersedia untuk diunduh melalui Google Drive.
+
+- **Nama file: best_model.pth
+- **Arsitektur: Custom CNN
+- **Jumlah kelas: 38
+- **Download model: [Klik di sini untuk mengunduh model](https://drive.google.com/drive/folders/14-POt-RodjNMhV81ZYfjQuxFWW3OCAe6?usp=sharing)
+
+Pastikan file model diunduh sebelum menjalankan proses inferensi.
 | Metrik          | Hasil  |
 | Test Accuracy   | 96,48% |
 | Macro Precision | 95,45% |
