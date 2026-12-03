@@ -66,10 +66,6 @@ Pastikan file model diunduh sebelum menjalankan proses inferensi.
 
 Model CNN yang telah dilatih tersedia untuk diunduh melalui Google Drive.
 
-- **Nama file:** `best_model.pth`
-- **Arsitektur:** Custom CNN
-- **Jumlah kelas:** 38
-- **Download model:** [Klik di sini untuk mengunduh model](MASUKKAN_LINK_GOOGLE_DRIVE_KAMU)
 
 ### Grafik Training
 
